@@ -1,0 +1,17 @@
+target/
+*.class
+*.log
+*.jar
+*.war
+.idea/
+*.iml
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+out/
+.DS_Store
+Thumbs.db
+dependency-reduced-pom.xml
